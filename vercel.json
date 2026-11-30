@@ -1,0 +1,209 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/o_nama.html",
+      "destination": "/#o-nama",
+      "permanent": true
+    },
+    {
+      "source": "/garancija_kvalitete.html",
+      "destination": "/#garancija",
+      "permanent": true
+    },
+    {
+      "source": "/index-4.html",
+      "destination": "/#kontakt",
+      "permanent": true
+    },
+    {
+      "source": "/najcesca_pitanja.html",
+      "destination": "/#pitanja",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.html",
+      "destination": "/usluge",
+      "permanent": true
+    },
+    {
+      "source": "/akcija.html",
+      "destination": "/usluge",
+      "permanent": true
+    },
+    {
+      "source": "/specijalizirani_servis.html",
+      "destination": "/usluge#peugeot-citroen",
+      "permanent": true
+    },
+    {
+      "source": "/odrzavanje_servis.html",
+      "destination": "/usluge#odrzavanje",
+      "permanent": true
+    },
+    {
+      "source": "/priprema_tehnicki.html",
+      "destination": "/usluge#tehnicki-pregled",
+      "permanent": true
+    },
+    {
+      "source": "/servis_ispusnih_sistema.html",
+      "destination": "/usluge#ispuh",
+      "permanent": true
+    },
+    {
+      "source": "/servis_kocionih_sistema.html",
+      "destination": "/usluge#kocnice",
+      "permanent": true
+    },
+    {
+      "source": "/servis_auto_klima.html",
+      "destination": "/usluge#klima",
+      "permanent": true
+    },
+    {
+      "source": "/vulkanizerske_usluge.html",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/vulkanizerske_usluge-html",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/montaza_balansiranje.html",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/euro_kuke.html",
+      "destination": "/usluge#euro-kuke",
+      "permanent": true
+    },
+    {
+      "source": "/euro_kuke.htmkl",
+      "destination": "/usluge#euro-kuke",
+      "permanent": true
+    },
+    {
+      "source": "/o_nama",
+      "destination": "/#o-nama",
+      "permanent": true
+    },
+    {
+      "source": "/garancija_kvalitete",
+      "destination": "/#garancija",
+      "permanent": true
+    },
+    {
+      "source": "/index-4",
+      "destination": "/#kontakt",
+      "permanent": true
+    },
+    {
+      "source": "/najcesca_pitanja",
+      "destination": "/#pitanja",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/usluge",
+      "permanent": true
+    },
+    {
+      "source": "/akcija",
+      "destination": "/usluge",
+      "permanent": true
+    },
+    {
+      "source": "/specijalizirani_servis",
+      "destination": "/usluge#peugeot-citroen",
+      "permanent": true
+    },
+    {
+      "source": "/odrzavanje_servis",
+      "destination": "/usluge#odrzavanje",
+      "permanent": true
+    },
+    {
+      "source": "/priprema_tehnicki",
+      "destination": "/usluge#tehnicki-pregled",
+      "permanent": true
+    },
+    {
+      "source": "/servis_ispusnih_sistema",
+      "destination": "/usluge#ispuh",
+      "permanent": true
+    },
+    {
+      "source": "/servis_kocionih_sistema",
+      "destination": "/usluge#kocnice",
+      "permanent": true
+    },
+    {
+      "source": "/servis_auto_klima",
+      "destination": "/usluge#klima",
+      "permanent": true
+    },
+    {
+      "source": "/vulkanizerske_usluge",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/vulkanizerske_usluge",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/montaza_balansiranje",
+      "destination": "/usluge#vulkanizer",
+      "permanent": true
+    },
+    {
+      "source": "/euro_kuke",
+      "destination": "/usluge#euro-kuke",
+      "permanent": true
+    },
+    {
+      "source": "/euro_kuke",
+      "destination": "/usluge#euro-kuke",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
+      ]
+    }
+  ]
+}
